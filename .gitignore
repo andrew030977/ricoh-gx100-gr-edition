@@ -1,0 +1,9 @@
+# Do not redistribute Ricoh's proprietary firmware binaries on public GitHub!
+# Users build SLAUNCH3 locally from Ricoh's official gx100-151.zip using scripts/.
+**/SLAUNCH3
+**/SLAUNCH7
+stock/
+unpacked/
+__pycache__/
+*.pyc
+.DS_Store
